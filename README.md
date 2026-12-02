@@ -41,7 +41,6 @@ A complete circle contains 360 degrees. The ten decimal digits, from 0 to 9, div
 $$
 \begin{flalign}
 &\frac{360^\circ}{10} = 36^\circ \\
-&\text{Each digit represents the following change in direction} &
 \end{flalign}
 $$
 
@@ -75,6 +74,12 @@ The first digit determines the starting direction:
 \[
 \theta_0 = d_0 \cdot 36^\circ
 \]
+
+$$
+\begin{flalign}
+&\theta_0 = d_0 \cdot 36^\circ \\
+\end{flalign}
+$$
 
 The starting position is the origin:
 
