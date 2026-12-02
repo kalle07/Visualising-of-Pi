@@ -42,6 +42,10 @@ A complete circle contains 360 degrees. The ten decimal digits, from 0 to 9, div
 \frac{360^\circ}{10}=36^\circ
 \]
 
+$$
+\frac{360^\circ}{10} = 36^\circ
+$$
+
 Each digit represents the following change in direction:
 
 | Digit | Angular increment |
