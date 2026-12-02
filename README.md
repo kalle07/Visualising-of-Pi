@@ -43,7 +43,10 @@ A complete circle contains 360 degrees. The ten decimal digits, from 0 to 9, div
 \]
 
 $$
-\frac{360^\circ}{10} = 36^\circ
+\begin{aligned}
+&\frac{360^\circ}{10} = 36^\circ \\
+&\text{Each digit represents the following change in direction}
+\end{aligned}
 $$
 
 Each digit represents the following change in direction:
