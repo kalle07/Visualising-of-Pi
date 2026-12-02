@@ -38,11 +38,7 @@ The purpose is to make the numerical sequence visually accessible and explore th
 
 A complete circle contains 360 degrees. The ten decimal digits, from 0 to 9, divide this circle into ten equal angular increments:
 
-$$
-\begin{aligned}
-&\frac{360^\circ}{10} = 36^\circ
-\end{aligned}
-$$
+$\frac{360^\circ}{10} = 36^\circ$
 
 Each digit represents the following change in direction:
 
