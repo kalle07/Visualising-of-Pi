@@ -92,10 +92,10 @@ This means that the direction depends on the complete sequence of digits process
 After updating the direction, the program creates a movement of exactly one unit:
 
 
-x_n=x_{n-1}+\cos(\theta_n)
+$x_n=x_{n-1}+\cos(\theta_n)$
 
 
-y_n=y_{n-1}+\sin(\theta_n)
+$y_n=y_{n-1}+\sin(\theta_n)$
 
 
 The angle is converted to radians when used in the trigonometric functions.
