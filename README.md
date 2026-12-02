@@ -21,7 +21,7 @@ now Pi: 200_000 digits, start in coordinate origin, a spectrum ranging from red 
 <img width="1802" height="1239" alt="grafik" src="https://github.com/user-attachments/assets/553a7e97-a6f6-4273-be75-51c4e19f36c9" />
 <br><br>
 
-now Pi: 1_000_000 digits, start in coordinate origin, a spectrum ranging 10 times from red to red to estimate the direction/trace (white box first 200k digits)<br>
+now Pi: 1_000_000 digits, start in coordinate origin, a spectrum ranging 5 times from red to red (all 200k) to estimate the direction/trace (white box first 200k digits)<br>
 you can use up to 1 billion digits it will work
 
 <img width="1802" height="1239" alt="grafik" src="https://github.com/user-attachments/assets/ad1e431c-28ce-4ed7-9864-253d2f51bfa7" />
