@@ -67,15 +67,7 @@ The algorithm follows four steps.
 
 The first digit determines the starting direction:
 
-\[
-\theta_0 = d_0 \cdot 36^\circ
-\]
-
-$$
-\begin{flalign}
-&\theta_0 = d_0 \cdot 36^\circ \\
-\end{flalign}
-$$
+$\theta_0 = d_0 \cdot 36^\circ$
 
 The starting position is the origin:
 
