@@ -5,6 +5,12 @@
 
 This program transforms the decimal digits of π into a geometric trajectory.
 
+Each digit is interpreted as an angular increment. These increments are accumulated to determine the current direction of movement. After each angular update, the program moves exactly one unit in that direction.
+
+The result is a continuous two-dimensional path whose movements are determined entirely by the sequence of digits of π.
+
+The purpose is to make the numerical sequence visually accessible and explore the geometric structures that emerge from it.
+<br>
 
 example: 0111111111
 
@@ -28,11 +34,7 @@ you can use up to 1 billion digits it will work
 
 <br><br><br>
 
-Each digit is interpreted as an angular increment. These increments are accumulated to determine the current direction of movement. After each angular update, the program moves exactly one unit in that direction.
 
-The result is a continuous two-dimensional path whose movements are determined entirely by the sequence of digits of π.
-
-The purpose is to make the numerical sequence visually accessible and explore the geometric structures that emerge from it.
 
 ## 2. The basic principle: Ten possible angular increments
 
